@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://between-teeth-guide.onrender.com/sitemap.xml
